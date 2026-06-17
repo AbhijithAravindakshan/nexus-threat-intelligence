@@ -1,0 +1,10 @@
+scapy
+scikit-learn
+pandas
+numpy
+flask
+flask-cors
+joblib
+reportlab
+psutil
+pywin32

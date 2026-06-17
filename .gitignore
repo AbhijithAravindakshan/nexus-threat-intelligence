@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.arff
+*.csv
+reports/
+quarantine/
+dataset/
+.env
+node_modules/
+dist/
