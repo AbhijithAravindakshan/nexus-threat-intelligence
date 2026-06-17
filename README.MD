@@ -104,7 +104,7 @@ PDF Report:       http://localhost:5000/report
 
 ### Step 1 — Clone the repository
 ```bash
-git clone https://github.com/YourUsername/nexus-threat-intelligence.git
+https://github.com/AbhijithAravindakshan/nexus-threat-intelligence.git
 cd nexus-threat-intelligence
 ```
 
@@ -252,12 +252,12 @@ Email + PDF report generated
 
 ## Author
 
-**Your Name**
-Cybersecurity enthusiast | Python developer
+**Abhijith Aravindakshan**
+Cybersecurity enthusiast | Developer
 
-- LinkedIn: https://linkedin.com/in/yourprofile
-- GitHub: https://github.com/YourUsername
-- Email: your_email@gmail.com
+- LinkedIn: https://www.linkedin.com/in/abhijith-a-5460a924a/
+- GitHub: https://github.com/AbhijithAravindakshan
+- Email: abhijitharavindakshan1382@gmail.com
 
 ---
 
